@@ -9,10 +9,10 @@
 
 ### 👩‍💻 About me
 
-- 🤖 I build AI agents and tools that connect LLMs to everyday software.
-- 📧 I made [ClaudePost](https://github.com/ZilongXue/claude-post), which lets Claude search, read, and send your email.
-- 🎓 I studied computer science at [Rice University](https://www.rice.edu/).
-- 🌐 I contribute to open source, including [Bitwarden](https://bitwarden.com/).
+- 💼 Software engineer working on LLM agents
+- 📧 Creator of [ClaudePost](https://github.com/ZilongXue/claude-post), which lets Claude search, read, and send your email
+- 🎓 Master's degree in computer science from [Rice University](https://www.rice.edu/)
+- 🌐 Open-source contributor, including [Bitwarden](https://bitwarden.com/)
 
 ### 🔧 Tech stack
 
@@ -21,10 +21,14 @@
   <img src="assets/badge-typescript.svg" alt="TypeScript">
   <img src="assets/badge-javascript.svg" alt="JavaScript">
   <img src="assets/badge-java.svg" alt="Java">
+  <img src="assets/badge-go.svg" alt="Go">
   <img src="assets/badge-react.svg" alt="React">
   <img src="assets/badge-redis.svg" alt="Redis">
   <img src="assets/badge-docker.svg" alt="Docker">
+  <img src="assets/badge-kafka.svg" alt="Kafka">
+  <img src="assets/badge-kubernetes.svg" alt="Kubernetes">
   <img src="assets/badge-azure.svg" alt="Azure">
+  <img src="assets/badge-langgraph.svg" alt="LangGraph">
   <img src="assets/badge-git.svg" alt="Git">
 </p>
 
