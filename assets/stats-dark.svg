@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="200" viewBox="0 0 410 200" role="img" aria-label="GitHub stats" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect x=".5" y=".5" width="409" height="199" rx="8" fill="#0d1117" stroke="#3d444d"/>
+<text x="24" y="36" font-size="16" font-weight="600" fill="#efefef">GitHub stats</text>
+<text x="24" y="84" font-size="28" font-weight="600" fill="#338ced">122</text>
+<text x="24" y="104" font-size="13" fill="#9c9c9c">Stars earned</text>
+<text x="210" y="84" font-size="28" font-weight="600" fill="#338ced">1,617</text>
+<text x="210" y="104" font-size="13" fill="#9c9c9c">Contributions, past year</text>
+<text x="24" y="152" font-size="28" font-weight="600" fill="#338ced">1,527</text>
+<text x="24" y="172" font-size="13" fill="#9c9c9c">Commits, past year</text>
+<text x="210" y="152" font-size="28" font-weight="600" fill="#338ced">90</text>
+<text x="210" y="172" font-size="13" fill="#9c9c9c">Pull requests</text>
+</svg>
