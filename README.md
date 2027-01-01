@@ -11,7 +11,7 @@
 
 - 🤖 I build AI agents and tools that connect LLMs to everyday software.
 - 📧 I made [ClaudePost](https://github.com/ZilongXue/claude-post), which lets Claude search, read, and send your email.
-- 🎓 I'm pursuing a Master of Computer Science at [Rice University](https://www.rice.edu/).
+- 🎓 I studied computer science at [Rice University](https://www.rice.edu/).
 - 🌐 I contribute to open source, including [Bitwarden](https://bitwarden.com/).
 
 ### 🔧 Tech stack
