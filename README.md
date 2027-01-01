@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-### 👨‍💻 About me
+### 👩‍💻 About me
 
 - 🤖 I build AI agents and tools that connect LLMs to everyday software.
 - 📧 I made [ClaudePost](https://github.com/ZilongXue/claude-post), which lets Claude search, read, and send your email.
@@ -41,7 +41,7 @@
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-    <img src="assets/activity-light.svg" alt="Contributions per week over the past year">
+    <img src="assets/activity-light.svg" alt="Contributions per week over the last 12 weeks">
   </picture>
 </p>
 

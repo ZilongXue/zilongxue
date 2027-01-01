@@ -30,7 +30,7 @@ const user = body.data.user;
 
 const repos = user.repositories.nodes;
 const calendar = user.contributionsCollection.contributionCalendar;
-const weeks = calendar.weeks.map((w) => ({
+const weeks = calendar.weeks.slice(-12).map((w) => ({
   date: w.contributionDays[0].date,
   count: w.contributionDays.reduce((n, d) => n + d.contributionCount, 0),
 }));
@@ -63,7 +63,7 @@ ${inner}
 </svg>
 `;
 
-const statsCard = (t) => card(t, 410, 200, 'GitHub stats', stats.map(([label, n], i) => {
+const statsCard = (t) => card(t, 410, 200, 'At a glance', stats.map(([label, n], i) => {
   const x = 24 + (i % 2) * 186, y = 84 + Math.floor(i / 2) * 68;
   return `<text x="${x}" y="${y}" font-size="28" font-weight="600" fill="${t.accent}">${num(n)}</text>
 <text x="${x}" y="${y + 20}" font-size="13" fill="${t.muted}">${esc(label)}</text>`;
@@ -82,20 +82,16 @@ const activityCard = (t) => {
   const W = 832, left = 24, base = 160, plot = 96, step = (W - 48) / weeks.length;
   const max = Math.max(1, ...weeks.map((w) => w.count));
   const peak = weeks.findIndex((w) => w.count === max);
-  let lastX = -99;
   const marks = weeks.map((w, i) => {
-    const x = left + i * step, h = w.count ? Math.max(3, (plot * w.count) / max) : 0, r = Math.min(4, h);
-    const bw = step - 3;
+    const x = left + 8 + i * step, h = w.count ? Math.max(3, (plot * w.count) / max) : 0, r = Math.min(4, h);
+    const bw = step - 16;
     let out = h ? `<path d="M${x.toFixed(1)} ${base}v${-(h - r).toFixed(1)}q0 ${-r} ${r} ${-r}h${(bw - 2 * r).toFixed(1)}q${r} 0 ${r} ${r}v${(h - r).toFixed(1)}z" fill="${t.accent}"/>` : '';
     if (i === peak && w.count) out += `<text x="${Math.min(W - 40, Math.max(40, x + bw / 2)).toFixed(1)}" y="${(base - h - 7).toFixed(1)}" font-size="12" text-anchor="middle" fill="${t.ink}">${num(w.count)}</text>`;
-    const month = w.date.slice(0, 7);
-    if (i && month !== weeks[i - 1].date.slice(0, 7) && x - lastX > 40 && x < W - 45) {
-      lastX = x;
-      out += `<text x="${x.toFixed(1)}" y="${base + 20}" font-size="12" fill="${t.muted}">${new Date(w.date).toLocaleString('en-US', { month: 'short', timeZone: 'UTC' })}</text>`;
-    }
+    const day = new Date(w.date).toLocaleString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+    out += `<text x="${(x + bw / 2).toFixed(1)}" y="${base + 20}" font-size="12" text-anchor="middle" fill="${t.muted}">${day}</text>`;
     return out;
   }).join('\n');
-  return card(t, W, 196, 'Contributions per week, past year', `<path d="M${left} ${base + 0.5}H${W - 24}" stroke="${t.border}"/>\n${marks}`);
+  return card(t, W, 196, 'Contributions per week, last 12 weeks', `<path d="M${left} ${base + 0.5}H${W - 24}" stroke="${t.border}"/>\n${marks}`);
 };
 
 for (const [name, t] of Object.entries(themes)) {
