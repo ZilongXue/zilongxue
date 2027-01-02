@@ -6,12 +6,12 @@
 <text x="122.0" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Oct 18</text>
 <text x="187.3" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Oct 25</text>
 <path d="M228.0 160v0q0 -3 3 -3h43.3q3 0 3 3v0.0z" fill="#338ced"/><text x="252.7" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Nov 1</text>
-<path d="M293.3 160v-63.2q0 -4 4 -4h41.3q4 0 4 4v63.2z" fill="#338ced"/><text x="318.0" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Nov 8</text>
-<path d="M358.7 160v-54.2q0 -4 4 -4h41.3q4 0 4 4v54.2z" fill="#338ced"/><text x="383.3" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Nov 15</text>
-<path d="M424.0 160v-92q0 -4 4 -4h41.3q4 0 4 4v92.0z" fill="#338ced"/><text x="448.7" y="57.0" font-size="12" text-anchor="middle" fill="#efefef">307</text><text x="448.7" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Nov 22</text>
-<path d="M489.3 160v-34.5q0 -4 4 -4h41.3q4 0 4 4v34.5z" fill="#338ced"/><text x="514.0" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Nov 29</text>
-<path d="M554.7 160v-63.9q0 -4 4 -4h41.3q4 0 4 4v63.9z" fill="#338ced"/><text x="579.3" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Dec 6</text>
-<path d="M620.0 160v-76.4q0 -4 4 -4h41.3q4 0 4 4v76.4z" fill="#338ced"/><text x="644.7" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Dec 13</text>
-<path d="M685.3 160v-47.3q0 -4 4 -4h41.3q4 0 4 4v47.3z" fill="#338ced"/><text x="710.0" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Dec 20</text>
-<path d="M750.7 160v-40.1q0 -4 4 -4h41.3q4 0 4 4v40.1z" fill="#338ced"/><text x="775.3" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Dec 27</text>
+<path d="M293.3 160v-60.3q0 -4 4 -4h41.3q4 0 4 4v60.3z" fill="#338ced"/><text x="318.0" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Nov 8</text>
+<path d="M358.7 160v-51.6q0 -4 4 -4h41.3q4 0 4 4v51.6z" fill="#338ced"/><text x="383.3" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Nov 15</text>
+<path d="M424.0 160v-87.8q0 -4 4 -4h41.3q4 0 4 4v87.8z" fill="#338ced"/><text x="448.7" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Nov 22</text>
+<path d="M489.3 160v-32.8q0 -4 4 -4h41.3q4 0 4 4v32.8z" fill="#338ced"/><text x="514.0" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Nov 29</text>
+<path d="M554.7 160v-60.9q0 -4 4 -4h41.3q4 0 4 4v60.9z" fill="#338ced"/><text x="579.3" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Dec 6</text>
+<path d="M620.0 160v-72.9q0 -4 4 -4h41.3q4 0 4 4v72.9z" fill="#338ced"/><text x="644.7" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Dec 13</text>
+<path d="M685.3 160v-45q0 -4 4 -4h41.3q4 0 4 4v45.0z" fill="#338ced"/><text x="710.0" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Dec 20</text>
+<path d="M750.7 160v-92q0 -4 4 -4h41.3q4 0 4 4v92.0z" fill="#338ced"/><text x="775.3" y="57.0" font-size="12" text-anchor="middle" fill="#efefef">321</text><text x="775.3" y="180" font-size="12" text-anchor="middle" fill="#9c9c9c">Dec 27</text>
 </svg>
